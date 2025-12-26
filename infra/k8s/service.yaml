@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: dazzling-radhika-62d120a078-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: dazzling-radhika-62d120a078
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
